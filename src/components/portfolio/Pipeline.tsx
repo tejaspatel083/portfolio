@@ -1,15 +1,23 @@
 import { motion } from "framer-motion";
 import { SectionHeader } from "./SectionHeader";
-import { ClipboardList, Code2, FlaskConical, Rocket, Activity } from "lucide-react";
+import { ClipboardList, Code2, FlaskConical, Rocket, Activity, ShieldCheck } from "lucide-react";
 
 const stages = [
+  {
+    icon: ShieldCheck,
+    name: "Enterprise Quality Engineering",
+    role: "Software Quality Engineer · Sun Life",
+    period: "10/2026 — Present",
+    text: "Drive enterprise quality engineering using Informatica IDMC for cloud data integration. Pioneer AI-powered test automation with GitHub Copilot AI, specially leveraging orQEstra for accelerated test design and execution. Conduct backend data integrity testing and complex query validations with PostgreSQL.",
+    color: "var(--neon-cyan)",
+  },
   {
     icon: ClipboardList,
     name: "Planning & Integration",
     role: "Associate SQE · Sun Life (FDM Contractor)",
-    period: "10/2023 — Present",
+    period: "10/2023 — 10/2026",
     text: "Collaborate in a dynamic QA team to ensure quality across multiple projects. Design and execute Tricentis Tosca automated tests, validate mainframe systems, and manage runs via qTest and JIRA.",
-    color: "var(--neon-cyan)",
+    color: "var(--neon-blue)",
   },
   {
     icon: FlaskConical,
@@ -17,15 +25,15 @@ const stages = [
     role: "QA Engineer · FDM Group",
     period: "01/2023 — 10/2023",
     text: "Performed manual and automated regression testing of Ticketing System. Engineered Selenium WebDriver + Cucumber BDD test suites in Java within Scrum sprints.",
-    color: "var(--neon-blue)",
+    color: "var(--neon-purple)",
   },
   {
     icon: Activity,
     name: "Support & Diagnostics",
     role: "Technical Support Advisor · Kelly Services",
     period: "08/2022 — 10/2022",
-    text: "Followed training procedures to diagnose and resolve software and hardware issues. Logged support calls in technical databases and handled secure data backups.",
-    color: "var(--neon-purple)",
+    text: "Served as an Apple Service Advisor, providing technical solutions to clients.",
+    color: "var(--neon-pink)",
   },
   {
     icon: Code2,

@@ -5,10 +5,10 @@ import { Download } from "lucide-react";
 
 const rotating = [
   "Automation",
+  "Informatica IDMC",
+  "orQEstra AI",
+  "PostgreSQL",
   "TOSCA",
-  "Reliability",
-  "BDD Testing",
-  "API Testing",
   "Quality Engineering",
 ];
 
@@ -45,7 +45,7 @@ export function Hero() {
             transition={{ duration: 0.6 }}
             className="font-mono-display text-xs tracking-[0.3em] text-neon-cyan"
           >
-            <span className="animate-pulse-neon">◉</span> SYSTEM // ASSOCIATE SOFTWARE QUALITY ENGINEER
+            <span className="animate-pulse-neon">◉</span> SYSTEM // SOFTWARE QUALITY ENGINEER
           </motion.div>
 
           <motion.h1
@@ -69,7 +69,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.25 }}
             className="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg text-justify"
           >
-            I'm <span className="text-foreground">Tejas Patel</span> — an Associate Software Quality Engineer
+            I'm <span className="text-foreground">Tejas Patel</span> — a Software Quality Engineer
             building automated test suites, behavior-driven frameworks, and high-coverage release gates
             for enterprise-grade products.
           </motion.p>

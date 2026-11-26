@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { GlowCard } from "@/components/ui/glow-card";
 import { SectionHeader } from "./SectionHeader";
-import { Github, ExternalLink, GaugeCircle } from "lucide-react";
+import { GaugeCircle } from "lucide-react";
 
 const projects = [
   {
@@ -22,7 +22,7 @@ const projects = [
     desc: "Comprehensive automated and manual testing suite for FDM's internal ticketing application, integrating behavior-driven Cucumber scripts with a Java/Selenium framework.",
     stack: ["Selenium WebDriver", "Cucumber", "Java", "Agile", "JIRA"],
     metrics: [
-      ["test coverage", "+35%"],
+      ["test coverage", "+80%"],
       ["defect catch", "94%"],
       ["regression", "100%"],
     ],
@@ -124,15 +124,6 @@ export function Projects() {
                       </div>
                     </div>
                   ))}
-                </div>
-
-                <div className="mt-6 flex items-center gap-4 font-mono-display text-xs">
-                  <a href="#" className="inline-flex items-center gap-1.5 text-muted-foreground transition-colors hover:text-foreground">
-                    <Github className="h-3.5 w-3.5" /> source
-                  </a>
-                  <a href="#" className="inline-flex items-center gap-1.5 transition-colors hover:opacity-80" style={{ color: "var(--glow)" }}>
-                    <ExternalLink className="h-3.5 w-3.5" /> live demo
-                  </a>
                 </div>
               </GlowCard>
             </motion.div>

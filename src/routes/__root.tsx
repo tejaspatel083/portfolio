@@ -72,10 +72,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Tejas Patel — Associate Software Quality Engineer" },
-      { name: "description", content: "Cinematic portfolio of an Associate Software Quality Engineer specializing in automation, API testing, and enterprise QA systems." },
+      { title: "Tejas Patel — Software Quality Engineer" },
+      { name: "description", content: "Cinematic portfolio of a Software Quality Engineer specializing in automation, API testing, and enterprise QA systems." },
       { name: "author", content: "Tejas Patel" },
-      { property: "og:title", content: "Tejas Patel — Associate Software Quality Engineer" },
+      { property: "og:title", content: "Tejas Patel — Software Quality Engineer" },
       { property: "og:description", content: "QA automation, API testing, and enterprise QA systems." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

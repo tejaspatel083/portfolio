@@ -43,7 +43,7 @@ export function About() {
         <SectionHeader
           index="01 / OPERATOR"
           title="A quality engineer dedicated to software excellence."
-          subtitle="Specialized in designing test automation suites, API testing, and backend validations. I implement test automation to bridge the gap between development and robust production releases."
+          subtitle="Specialized in cloud data platforms with Informatica IDMC, backend validation with PostgreSQL, and AI-accelerated testing via GitHub Copilot (orQEstra), alongside TOSCA automation for enterprise systems."
         />
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -78,18 +78,16 @@ export function About() {
           <GlowCard glowColor="cyan" className="lg:col-span-2">
             <div className="font-mono-display text-[11px] tracking-widest text-neon-cyan">// MISSION_BRIEF</div>
             <p className="mt-4 text-base leading-relaxed text-foreground/90 text-justify">
-              I am an Associate Software Quality Engineer with experience in developing robust automation frameworks, validating API layers, and conducting integration testing. I leverage tools like Tricentis Tosca, Selenium WebDriver, and Gherkin/Cucumber to automate complex testing scenarios and improve delivery quality.
-            </p>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground text-justify">
-              Recent focus: Automated mainframe testing, cross-browser validation suites, real-time database verification (SQL/Firebase), and embedding test suites directly into Agile sprint flows via JIRA and qTest.
+              I am a Software Quality Engineer at Sun Life with expertise in cloud data management, test automation frameworks, and backend data validation. I work with Informatica IDMC software, perform extensive database validations using PostgreSQL, and leverage GitHub Copilot AI — specifically orQEstra — to accelerate automated test authoring and drive continuous quality.
             </p>
           </GlowCard>
           <GlowCard glowColor="purple">
             <div className="font-mono-display text-[11px] tracking-widest text-neon-purple">// REGISTRY</div>
             <ul className="mt-4 space-y-2 font-mono-display text-sm">
               {[
-                ["role", "Associate SQE @ Sun Life"],
-                ["contract", "FDM Group Contractor"],
+                ["role", "Software Quality Engineer @ Sun Life"],
+                ["company", "Sun Life"],
+                ["stack", "IDMC · orQEstra · PostgreSQL"],
                 ["location", "Toronto, Canada"],
                 ["status", "Active"],
               ].map(([k, v]) => (

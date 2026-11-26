@@ -5,24 +5,27 @@ import { SectionHeader } from "./SectionHeader";
 type Skill = { name: string; level: number; years: number; cluster: "auto" | "perf" | "lang" | "infra" };
 
 const skills: Skill[] = [
-  { name: "Selenium", level: 92, years: 3, cluster: "auto" },
-  { name: "Cucumber", level: 90, years: 3, cluster: "auto" },
-  { name: "TOSCA", level: 94, years: 2, cluster: "auto" },
-  { name: "API Testing", level: 88, years: 3, cluster: "auto" },
-  { name: "Manual Testing", level: 92, years: 3, cluster: "auto" },
+  { name: "TOSCA", level: 90, years: 2, cluster: "auto" },
+  { name: "Selenium", level: 85, years: 1, cluster: "auto" },
+  { name: "Cucumber", level: 85, years: 1, cluster: "auto" },
+  { name: "IDMC", level: 85, years: 1, cluster: "auto" },
+  { name: "API Testing", level: 80, years: 1, cluster: "auto" },
+  { name: "Manual Testing", level: 97, years: 3, cluster: "auto" },
 
-  { name: "Android", level: 85, years: 2, cluster: "perf" },
-  { name: "Firebase", level: 82, years: 2, cluster: "perf" },
-  { name: "SQL", level: 86, years: 3, cluster: "perf" },
-  { name: "Retrofit", level: 80, years: 1, cluster: "perf" },
+  { name: "PostgreSQL", level: 85, years: 2, cluster: "perf" },
+  { name: "SQL", level: 85, years: 2, cluster: "perf" },
+  { name: "Firebase", level: 70, years: 2, cluster: "perf" },
+  { name: "Android", level: 70, years: 2, cluster: "perf" },
+  { name: "Retrofit", level: 75, years: 1, cluster: "perf" },
 
-  { name: "Java", level: 88, years: 5, cluster: "lang" },
-  { name: "XML", level: 82, years: 2, cluster: "lang" },
-  { name: "Gherkin", level: 85, years: 3, cluster: "lang" },
+  { name: "Java", level: 80, years: 2, cluster: "lang" },
+  { name: "Gherkin", level: 85, years: 1, cluster: "lang" },
+  { name: "XML", level: 80, years: 2, cluster: "lang" },
 
-  { name: "UNIX", level: 80, years: 2, cluster: "infra" },
-  { name: "JIRA & qTest", level: 90, years: 3, cluster: "infra" },
-  { name: "Agile (Scrum)", level: 94, years: 5, cluster: "infra" },
+  { name: "orQEstra (AI)", level: 90, years: 1, cluster: "infra" },
+  { name: "JIRA & qTest", level: 98, years: 3, cluster: "infra" },
+  { name: "Agile (Scrum)", level: 98, years: 3, cluster: "infra" },
+  { name: "UNIX", level: 80, years: 1, cluster: "infra" },
 ];
 
 const clusterMeta: Record<Skill["cluster"], { label: string; color: string; hex: string }> = {
